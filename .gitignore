@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Darts / PyTorch / Lightning
+*.ckpt
+*.pt
+*.pth
+*.onnx
+lightning_logs/
+.darts/
+logs/
+
+# Data (adjust as you like)
+data/
+*.csv
+*.parquet
+
+# OS cruft
+.DS_Store
+Thumbs.db
