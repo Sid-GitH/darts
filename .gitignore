@@ -20,7 +20,7 @@ lightning_logs/
 .darts/
 logs/
 
-# Data (adjust as you like)
+# Data 
 data/
 *.csv
 *.parquet
